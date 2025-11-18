@@ -1,4 +1,4 @@
-# AntRoute Simulator
+# AntRoute Simulator for TSYP RAS x VTS Challange
 
 A sophisticated **decentralized multi-agent delivery system simulation** that demonstrates autonomous agents coordinating using swarm intelligence principles. This React-based visualization shows how delivery robots/drones can work together without centralized control.
 
